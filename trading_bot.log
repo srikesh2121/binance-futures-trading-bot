@@ -1,0 +1,14 @@
+2026-05-08 12:34:36,601 - INFO - Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-05-08 12:34:38,161 - ERROR - Order failed: APIError(code=-2014): API-key format invalid.
+2026-05-08 12:36:58,018 - INFO - Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-05-08 12:36:58,876 - ERROR - Order failed: APIError(code=-2014): API-key format invalid.
+2026-05-08 12:40:20,694 - INFO - Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-05-08 12:40:36,853 - ERROR - Order failed: APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2026-05-08 12:42:27,127 - INFO - Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-05-08 12:42:31,860 - ERROR - Order failed: APIError(code=-1022): Signature for this request is not valid.
+2026-05-08 13:08:21,040 - INFO - Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-05-08 13:08:23,386 - INFO - API Response: {'orderId': 13120076430, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ6e54da62bff69d12cff394', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1778225904343}
+2026-05-08 13:11:25,107 - INFO - Placing order: BTCUSDT SELL LIMIT qty=0.001 price=90000.0
+2026-05-08 13:11:25,296 - INFO - API Response: {'orderId': 13120081679, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ801ab5bce3dd4b06eeff36', 'price': '90000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1778226088407}
+2026-05-08 13:20:50,736 - INFO - Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-05-08 13:20:51,046 - INFO - API Response: {'orderId': 13120097492, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ48c65b1ae47dc091bdb6fb', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1778226654028}
